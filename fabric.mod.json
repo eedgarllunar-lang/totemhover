@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "totemhover",
+	"version": "${version}",
+	"name": "TotemHover",
+	"description": "When you open your inventory, your cursor moves onto a Totem of Undying. Hover only: it never clicks or moves items.",
+	"authors": ["You"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.totemhover.TotemHoverClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
